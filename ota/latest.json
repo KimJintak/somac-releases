@@ -1,9 +1,9 @@
 {
   "version": "1.0.73",
-  "build": 386,
-  "ipa_url": "https://github.com/KimJintak/somac-releases/releases/download/ota-ios/somac-1.0.73-386.ipa",
-  "ios_url": "itms-services://?action=download-manifest&url=https://kimjintak.github.io/somac-releases/ota/manifest-386.xml",
-  "notes": "AI 대화 안전 수리 묶음 — 일정과 알람은 말하신 뜻을 확인한 뒤 저장하고, 모르는 날짜를 오늘로 읽던 문제와 안드로이드 지도에 내 위치가 안 보이던 문제를 고쳤습니다.",
-  "source_sha": "5f8ae67e262c65dab280626654f71350987e4fa2",
+  "build": 387,
+  "ipa_url": "https://github.com/KimJintak/somac-releases/releases/download/ota-ios/somac-1.0.73-387.ipa",
+  "ios_url": "itms-services://?action=download-manifest&url=https://kimjintak.github.io/somac-releases/ota/manifest-387.xml",
+  "notes": "나의 기록을 계정에 저장(폰을 바꿔도 따라옴) · 말로 만든 일정을 구글 캘린더에 올림 · 가벼운 명령은 확인 없이 바로 · 차에서 AI 답을 기다리는 시간 늘림 · 서버 오류 정직하게 알림",
+  "source_sha": "e178f6986385d74ae897bd66c7b21fbacaebd17a",
   "source_dirty": false
 }
