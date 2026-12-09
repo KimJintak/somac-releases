@@ -1,9 +1,9 @@
 {
   "version": "1.0.73",
-  "build": 387,
-  "ipa_url": "https://github.com/KimJintak/somac-releases/releases/download/ota-ios/somac-1.0.73-387.ipa",
-  "ios_url": "itms-services://?action=download-manifest&url=https://kimjintak.github.io/somac-releases/ota/manifest-387.xml",
-  "notes": "나의 기록을 계정에 저장(폰을 바꿔도 따라옴) · 말로 만든 일정을 구글 캘린더에 올림 · 가벼운 명령은 확인 없이 바로 · 차에서 AI 답을 기다리는 시간 늘림 · 서버 오류 정직하게 알림",
-  "source_sha": "e178f6986385d74ae897bd66c7b21fbacaebd17a",
+  "build": 389,
+  "ipa_url": "https://github.com/KimJintak/somac-releases/releases/download/ota-ios/somac-1.0.73-389.ipa",
+  "ios_url": "itms-services://?action=download-manifest&url=https://kimjintak.github.io/somac-releases/ota/manifest-389.xml",
+  "notes": "말로 아이폰 미리 알림 등록 · 사진으로 건강 기록 · 영수증 사진은 확인 뒤 가계부에(AI 를 못 쓰면 등록하지 않음) · 아바타가 말할 때 입 모양 · 같은 안내 반복 줄임 · 큰 글 보내기 수리",
+  "source_sha": "8819de433181c6ee995d4528fd5d5b56f8933fa2",
   "source_dirty": false
 }
