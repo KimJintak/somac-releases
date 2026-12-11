@@ -1,9 +1,9 @@
 {
   "version": "1.0.73",
-  "build": 392,
-  "ipa_url": "https://github.com/KimJintak/somac-releases/releases/download/ota-ios/somac-1.0.73-392.ipa",
-  "ios_url": "itms-services://?action=download-manifest&url=https://kimjintak.github.io/somac-releases/ota/manifest-392.xml",
-  "notes": "1. 저장이 실패하면 실제 까닭을 알려 줘요 — 친구·그룹 이름 바꾸기, 할 일 추가, 기록 사진 붙이기·빼기, 긴급 연락처, 돌봄 알림 «해결», 보호자 순서, 즐겨찾기, 명함 복구. 이미 지워졌거나 바꿀 수 없는 것이면 그렇게 말해요. 계정을 바꿔도 공유한 글의 요약이 사라지지 않아요.\n2. 기기 캘린더에 일정 넣기 설정이 저장되지 않으면 알려 주고 다시 시도할 수 있어요.\n3. 건강 검사 화면에서 계정을 바꾸면 이전 계정의 검사 결과를 바로 숨기고 새 계정 것을 불러와요.\n4. 팀 주인이 팀원 역할을 바꾸면 이제 서버에도 저장돼요.\n5. 건강 결과지에서 목록에 없는 «기타 항목»과 결과지 종류(검진·인바디·피검사)도 저장돼요.\n6. AI 대화에서 승차권(KTX 등) 사진을 보내면 일정으로 등록할지 물어봐요. «일정 등록해줘»라고 함께 쓰면 바로 등록해요. (지금은 Codex 로 연결했을 때)\n7. 돌봄 화면의 «집 연결»이 꺼짐·켜짐을 바르게 보여 주고, 집 Home Assistant 와 연결해 켤 수 있어요(기본은 꺼짐).\n8. KTX·기차를 타면 자가용이 아니라 기차로 기록돼요. 내 차는 처음 한 번 블루투스를 ‹내 차로 등록›하면 자동으로 알아봐요.\n9. 맥 앱에서 위치 권한을 물어볼 수 있게 됐어요. 차량 화면에 «위치 권한이 꺼져 있어요»가 계속 뜨던 것을 고쳤어요.",
-  "source_sha": "f4820e47b2af94dafbc0f347251c1cb18193736d",
+  "build": 393,
+  "ipa_url": "https://github.com/KimJintak/somac-releases/releases/download/ota-ios/somac-1.0.73-393.ipa",
+  "ios_url": "itms-services://?action=download-manifest&url=https://kimjintak.github.io/somac-releases/ota/manifest-393.xml",
+  "notes": "1. AI 대화에 사진을 보내면 Claude·OpenAI·Gemini 로 연결했을 때도 AI 가 직접 읽어요. 승차권은 일정, 영수증은 가계부 등록을 물어봐요(392 에서는 Codex 만).\n2. 전기·수도·가스 고지서 사진을 보내면 사용량을 기록할지 물어봐요.\n3. 통화 목록 화면을 찍어 보내면 통화 기록으로 남길지 확인한 뒤 저장해요.\n4. 인터넷이 될 때는 사진을 AI 가 읽고, 안 될 때는 사진을 보내지 않고 폰이 읽은 내용으로만 도와요.\n5. 같은 사진에는 같은 제안을 한 번만 해요. «아니요» 로 닫은 제안이 다시 뜨지 않아요.\n6. 처음 설정을 마치면 고른 유형 이름이 바르게 보여요(영어 내부 이름이 보이던 것을 고쳤어요).\n7. 팀 화면에서 팀원을 번호 대신 이름으로 보여 줘요. 이름을 못 불러오면 «이름을 불러올 수 없는 멤버» 라고 알려요.\n8. 팀원을 초대하면 인원 수가 바로 맞게 바뀌고, 팀 목록의 인원 수도 실제와 같아요.",
+  "source_sha": "8212c8f7258fd0a741b4c089c0ca2d10b6ce87c1",
   "source_dirty": false
 }
