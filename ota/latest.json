@@ -1,9 +1,9 @@
 {
   "version": "1.0.73",
-  "build": 394,
-  "ipa_url": "https://github.com/KimJintak/somac-releases/releases/download/ota-ios/somac-1.0.73-394.ipa",
-  "ios_url": "itms-services://?action=download-manifest&url=https://kimjintak.github.io/somac-releases/ota/manifest-394.xml",
-  "notes": "1. 팀 화면에서 이름을 정하지 않은 팀원은 «이름 없는 멤버», 이름을 불러오지 못했을 때만 «이름을 불러올 수 없는 멤버» 로 나눠 보여 줘요.\n2. 팀원 화면에서 뒤로 나오면 팀 목록의 인원 수가 바로 맞게 바뀌어요. 목록을 다시 불러오지 못하면 지금 보이는 것이 이전 목록이라고 알려요.\n3. AI 가 실제로는 하지 못했는데 «기억했어요»·«수정했어요»·«지웠어요» 라고 답하면, 그 아래에 «실제로는 바뀌지 않았어요» 라는 한 줄이 붙어요.\n4. AI 대화에서 일정 보완·수정이 저장되지 않으면 그 까닭(로그인 필요 · 연결 안 됨 · 대상을 찾지 못함)을 알려 줘요.\n5. 건강검진·피검사·인바디 결과지 사진을 AI 대화에 보내면 «검사 결과지 같아요. 건강 기록에 넣을까요?» 라고 물어요. «네» 를 누르면 확인 화면에서 값을 보고 고친 뒤 저장해요.\n6. AI 엔진을 «온디바이스» 로 고르면, 폰 AI 가 못 한 대화 요약·일기 요약·일정 해석·기억 정리·회의록 정리를 클라우드로 넘기지 않아요.\n7. AI 엔진에서 «Auto» 를 고르면 앱을 다시 켜도 Auto 로 남아요(전에는 온디바이스로 바뀌었어요). 차(CarPlay)에서도 폰과 같은 순서로 답해요.",
-  "source_sha": "a46f5119ea24530fb84684aca9752ef5684c53ef",
+  "build": 395,
+  "ipa_url": "https://github.com/KimJintak/somac-releases/releases/download/ota-ios/somac-1.0.73-395.ipa",
+  "ios_url": "itms-services://?action=download-manifest&url=https://kimjintak.github.io/somac-releases/ota/manifest-395.xml",
+  "notes": "1. AI 대화를 마치면 폰 AI 가 대화 기록과 하루 요약을 만들어요. AI 키가 없어도 기록이 남아요.\n2. AI 엔진이 «온디바이스» 면 이 요약과 기억 정리가 폰 밖으로 나가지 않아요. «Auto»·클라우드도 폰 AI 가 먼저 해 보고, 못 할 때만 클라우드로 넘겨요.\n3. 선생님 가르침은 기억을 켜 두었을 때만 AI 가 써요. 클라우드나 선생님에게 보내는 대화에는 «선생님과 맞춤 맥락 공유» 를 켜야 실려요(처음엔 꺼져 있어요).\n4. 설정 › 기억 › «선생님 가르침» 의 «전체 삭제» 가 예전에 서버에 백업된 사본도 함께 지워요. 로그인 전이면 «이 기기에서 지웠어요» 라고 알려요.\n5. 일정 화면에서 손으로 넣은 일정도 아이폰·안드로이드 캘린더에 같이 들어가요.\n6. 매일·매주·매월 반복 일정은 폰 캘린더에도 반복으로 들어가요.\n7. 음력 반복 일정은 앱에 «음력» 으로 그대로 보여요. 폰 캘린더와 알림에는 첫 회만 들어가고, 앱이 그렇게 알려 줘요.",
+  "source_sha": "66494bbd76257e528c3a699f57c5b1ad9dd92fe2",
   "source_dirty": false
 }
