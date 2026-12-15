@@ -1,9 +1,9 @@
 {
-  "version": "1.0.73",
-  "build": 397,
-  "ipa_url": "https://github.com/KimJintak/somac-releases/releases/download/ota-ios/somac-1.0.73-397.ipa",
-  "ios_url": "itms-services://?action=download-manifest&url=https://kimjintak.github.io/somac-releases/ota/manifest-397.xml",
-  "notes": "1. 운동을 기록하고 홈으로 돌아오면 «오늘의 소맥 온도» 가 바로 다시 계산돼요. 화면을 아래로 당겨도 다시 세요.\n2. CarPlay 에서 내비 앱이 휴대폰에서 열리면, 차량 화면에서 «Apple 지도로 안내할까요?» 를 물어 바로 길 안내를 받을 수 있어요.\n3. «주유하셨나요?» 창에 «영수증 찍기»·«계기판 찍기» 버튼이 생겼어요.\n4. 가계부에 «뒤로» 버튼이 생겼어요. 거래를 길게 눌러 골라 «모임 가계부로 보내기»·«업무·개인 한꺼번에 바꾸기» 를 할 수 있어요.\n5. 글자 칸 밖을 누르거나 탭을 바꾸면 키보드가 내려가요.\n6. 폰 AI 모델은 셀룰러에서는 받지 않고 Wi-Fi 를 기다려요. 설정에서 «지금 받기» 로 직접 받을 수도 있어요.\n7. 인터넷이 없을 때 폰 AI 의 짧은 답이 «답하지 못했어요» 로 바뀌던 문제를 고쳤어요.\n8. 말 속 낱말이 집 기기 이름과 우연히 겹쳐 기기가 움직이던 일을 줄였어요.\n9. 사진으로 처방전도 문서로 알아봐요. 설정에 «AI 성장» 카드가 생겼어요.\n10. AI 답 안에 일정·가계부 쓰기나 집 기기 명령이 다른 글과 섞여 있으면 바로 실행하지 않고 다시 말해 달라고 안내해요.\n11. 서버 AI 로 보내는 기억은 «선생님과 맞춤 맥락 공유» 를 켠 경우에만 보내요. 터미널(CLI)로 AI 를 연결한 사용자는 처음부터 켜져 있어요.\n12. Windows·Linux·Mac 자동 업데이트가 빠진 파일이 있는 판을 받지 않아요.",
-  "source_sha": "28e8098dbd71884b978a516bf707d6a604a7981a",
+  "version": "1.0.74",
+  "build": 398,
+  "ipa_url": "https://github.com/KimJintak/somac-releases/releases/download/ota-ios/somac-1.0.74-398.ipa",
+  "ios_url": "itms-services://?action=download-manifest&url=https://kimjintak.github.io/somac-releases/ota/manifest-398.xml",
+  "notes": "1. 주유소에 5~10분만 들렀다 가도 «주유하셨나요?» 를 물어요. 서 있는 동안 GPS 가 한 번 튀어도 창이 먼저 닫히지 않아요.\n2. 영어 등 다른 말로 «내일·모레» 일정을 물어도 그 날 일정을 보여줘요.\n3. 메모리 12GB 이상 폰은 더 큰 폰 AI(E4B)를 고를 수 있어요 — Wi-Fi 에서만, 저장 공간을 먼저 확인하고, 다 받은 뒤에 바꿔요.\n4. «거실 불» 처럼 방·기기 이름을 붙인 말을 여러 언어로 더 잘 알아들어요.\n5. 음력 30일이 없는 달의 음력 반복 일정이 앱과 웹에서 같은 날로 보여요.\n6. «폰 안에서만» 쓰기로 한 기록(대화 기록·하루 요약·일기·사진 자동 기록)은 서버 AI 로 보내지 않아요.\n7. 차에서 같은 이름의 연락처에 전화할 때 확인을 두 번 묻지 않아요.\n8. AI 대화로 가계부 거래를 고치거나 지울 수 있어요.",
+  "source_sha": "5aa481d85bbdeb627093fe16f06d0f1c20aa1875",
   "source_dirty": false
 }
