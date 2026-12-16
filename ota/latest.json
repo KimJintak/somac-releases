@@ -1,9 +1,9 @@
 {
   "version": "1.0.74",
-  "build": 402,
-  "ipa_url": "https://github.com/KimJintak/somac-releases/releases/download/ota-ios/somac-1.0.74-402.ipa",
-  "ios_url": "itms-services://?action=download-manifest&url=https://kimjintak.github.io/somac-releases/ota/manifest-402.xml",
-  "notes": "보안 수리: 일정 제목 등 바깥 글에 든 명령이 실행되지 않게 막았어요",
-  "source_sha": "de94e3098be68e8aeefc48cf0330e07f0716f9e8",
+  "build": 403,
+  "ipa_url": "https://github.com/KimJintak/somac-releases/releases/download/ota-ios/somac-1.0.74-403.ipa",
+  "ios_url": "itms-services://?action=download-manifest&url=https://kimjintak.github.io/somac-releases/ota/manifest-403.xml",
+  "notes": "SOMAC 1.0.74 (403)\n\n• 새로 시작하는 분을 위한 안내 7단계 — 로그인·동의·이름·AI 고르기·캘린더 연결을 한 번에. 끝나면 바로 대화로 시작합니다.\n• 동의는 계정마다 따로 받습니다. 같은 폰에서 다른 계정으로 바꿔도 이전 계정의 동의를 물려받지 않습니다.\n• 대화 화면이 더 가볍고 깔끔해졌습니다 — 입력창이 한 알약으로 모이고, 답을 기다릴 때 작은 «•••» 가 보입니다.\n• AI 캐릭터를 고를 수 있어요 — 대화 화면 위 얼굴을 누르면 4명 중에서 고르고, 목소리와 입모양도 따라 바뀝니다.\n• 메일 연결이 아직 안 된 경우 «메일 읽기는 준비 중이에요» 라고 정확히 안내합니다.\n• 결제 관련 안내를 한국어로 정리했습니다(돈이 나가지 않은 경우 그렇게 알려 드립니다).\n• 서버 이전을 위한 준비가 들어갔습니다(로그인은 그대로 유지됩니다).",
+  "source_sha": "d48f1bbd9a0846ca605d588f59903a68d2e889a7",
   "source_dirty": false
 }
