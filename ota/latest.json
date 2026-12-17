@@ -1,9 +1,9 @@
 {
   "version": "1.0.74",
-  "build": 404,
-  "ipa_url": "https://github.com/KimJintak/somac-releases/releases/download/ota-ios/somac-1.0.74-404.ipa",
-  "ios_url": "itms-services://?action=download-manifest&url=https://kimjintak.github.io/somac-releases/ota/manifest-404.xml",
-  "notes": "SOMAC 1.0.74 (404)\n\n• 처음 대화를 시작하면 이름으로 인사하고 «제가 할 수 있는 일» 을 짧게 알려 드립니다.\n• 대화 화면 위쪽 얼굴·이름이 화면 위 카메라 부분에 가리지 않게 고쳤습니다.\n• AI 가 답하는 동안 한 줄 더 보내도 앞뒤 대화가 섞이지 않게 고쳤습니다.\n• «폰 밖으로 안 보냄» 모드에서 파일 첨부도 클라우드로 나가지 않게 막았습니다.\n• 옛 이름 «지니» 가 남아 있던 도움말을 정리했습니다.",
-  "source_sha": "0ff58ea96419950b00116ca48b94aca07f92e282",
+  "build": 406,
+  "ipa_url": "https://github.com/KimJintak/somac-releases/releases/download/ota-ios/somac-1.0.74-406.ipa",
+  "ios_url": "itms-services://?action=download-manifest&url=https://kimjintak.github.io/somac-releases/ota/manifest-406.xml",
+  "notes": "SOMAC 1.0.74 (406)\n\n• «폰 밖으로 안 보냄» 모드에서는 홈 화면 인사이트, 통화 메모 요약, 라이프로그 사진·링크 정리, 노트 요약, 영수증·명함 읽기, 차·안경 대화도 서버 AI 로 보내지 않습니다. 안경으로 찍은 명함도 폰 AI 를 쓰는 동안에는 서버로 보내지 않습니다.\n• 막힌 기능은 «폰 AI 전용이라 서버 AI 를 쓰는 ○○은 하지 않았어요» 라고 알려 드립니다. 기록 추가에서 영수증을 찍을 때도 키 설정 안내보다 이 안내가 먼저 나옵니다. AI 대화 ⋮ «엔진 바꾸기» 에서 다른 AI 를 고르면 쓸 수 있어요.\n• 폰 AI 가 준비되지 않았을 때 다른 AI 가 몰래 대신 답하지 않습니다. «선생님께 물어봐» 처럼 직접 부탁하면 답해 드리고, 그 답에는 «서버 AI 선생님 답» 이라고 표시합니다.\n• 대화 도중 AI 엔진을 바꿔도 이미 시작한 대화는 폰 안에서 끝납니다.\n• 대화에 불러온 일정 정보는 폰 안에서만 쓰고, 서버 AI 나 학습으로 보내지 않습니다.\n• 아이폰이 잠겨 있어 건강 데이터를 못 읽었을 때 «데이터 없음» 으로 넘기지 않고 알려 드리며, 잠금을 풀고 건강 화면을 다시 열면 다시 읽습니다.\n• 홈·데이터 화면 위쪽이 화면 위 카메라 부분에 가리지 않게 고쳤습니다.",
+  "source_sha": "13ad2bb58beaafd3dde0614275f86afd3dbd24e3",
   "source_dirty": false
 }
