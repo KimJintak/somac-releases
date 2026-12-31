@@ -5,5 +5,8 @@
   "ios_url": "itms-services://?action=download-manifest&url=https://kimjintak.github.io/somac-releases/ota/manifest-442.xml",
   "notes": "SOMAC 1.0.87 (442)\n• 3D 캐릭터: 대화 화면의 「3D」 단추나 캐릭터 두 번 빠르게 누르기로 열 수 있고, 음성 대화를 시작하면 자동으로 열립니다(운전 중 제외). 답을 읽는 동안 입이 움직입니다.\n• 지난 대화를 말 한마디로 찾고, 검색 결과를 누르면 그 말이 있던 자리로 갑니다.\n• 맡긴 일과 예약한 일을 대화 안 카드로 보고, 설정에서 예약 목록을 관리합니다.\n• 아침 브리핑 메일이 「긴급·회신필요」「일정·할일」「참고·보관」으로 나뉘어 보입니다.\n• 폰 AI 가 멈췄을 때 다시 살아나는 순서를 손봤습니다.\n• 기록장·친구 차단·AI 음성 통화는 서버가 준비되는 동안 「준비 중」으로 보입니다. 네이버 메일 연결은 아직 꺼져 있습니다.",
   "source_sha": "36700090661c8a94da1c941b0a12267613ef03be",
-  "source_dirty": false
+  "source_dirty": false,
+  "min_build": 442,
+  "maintenance_message": "서버 이전 작업으로 약 1시간 앱 사용이 제한될 수 있어요. 끝나면 자동으로 돌아옵니다.",
+  "maintenance_block": false
 }
